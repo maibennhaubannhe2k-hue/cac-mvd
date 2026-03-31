@@ -1,0 +1,5 @@
+{
+  "name": "ConveyorScan Pro",
+  "description": "Real-time warehouse conveyor order management system with carrier detection and duplicate scan prevention.",
+  "requestFramePermissions": []
+}
